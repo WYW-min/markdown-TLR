@@ -1,0 +1,14 @@
+[title]
+promote_numbered_plain_lines = true
+max_promoted_title_length = 80
+
+[catalog_recall]
+max_gap = 1
+
+[catalog_locate]
+strategy = "heuristic"
+
+[pipeline]
+write_artifacts = true
+output_dir = "artifacts/default"
+show_progress = true
